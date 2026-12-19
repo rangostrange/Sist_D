@@ -1,2 +1,2 @@
 # Sist_D
-Ejercicios de sistemas distribuidos
+Ejercicio 8C
